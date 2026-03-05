@@ -1,0 +1,17 @@
+<%- include("plantillas/cabecera",{miTitulo:'Soy la pagina repaso.', miAlertaParte1:"Hola mitfno.html", miAlertaParte2:"Proecedo de la pagina dinamica: repaso.ejs"}) %>
+  <h1>ESTOY EN UNA PRUEBA DE EJS</h1>
+  <h2>
+    Este es el dato que me pasa el app.get cuando trata la ruta de una peticion
+    HTTP GET
+  </h2>
+  <p>
+    El dato que paso es mi número de teléfono. Con =. Paso el valor escapado
+    (HTML escapado): <%=miTelefono%> YO: HTML escapado. No es una etiqueta de
+    html es texto. El navegador no renderiza la etiqueta porque es texto.
+  </p>
+  <p>
+    El dato que paso es mi número de teléfono. Con -. Paso el valor NO escapado:
+    <%-miTelefono%>
+  </p>
+  <%- include("plantillas/pie.ejs") %>
+</body>
